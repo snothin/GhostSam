@@ -28,6 +28,7 @@ import androidx.compose.material.icons.rounded.Fingerprint
 import androidx.compose.material.icons.rounded.MoreHoriz
 import androidx.compose.material.icons.rounded.Public
 import androidx.compose.material.icons.rounded.Radio
+import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.Science
 import androidx.compose.material.icons.rounded.SettingsInputAntenna
 import androidx.compose.material.icons.rounded.SystemUpdate
@@ -350,6 +351,7 @@ fun SystemToolsScreen(
 private val toolIcons: Map<Int, ImageVector> = mapOf(
     R.string.tools_terminal to Icons.Rounded.Terminal,
     R.string.tools_shell_identity to Icons.Rounded.Fingerprint,
+    R.string.tools_restart_display_composer to Icons.Rounded.Refresh,
     R.string.tools_band_selection to Icons.Rounded.SettingsInputAntenna,
     R.string.tools_service_mode to Icons.Rounded.Radio,
     R.string.tools_band_priority to Icons.AutoMirrored.Rounded.Sort,

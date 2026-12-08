@@ -423,6 +423,8 @@
     <string name="tools_terminal_summary">Interactive shell (su / wireless debug / Shizuku)</string>
     <string name="tools_shell_identity">Shell Identity</string>
     <string name="tools_shell_identity_summary">Confirm uid, SELinux context and kernel info</string>
+    <string name="tools_restart_display_composer">Restart Display Composer</string>
+    <string name="tools_restart_display_composer_summary">Fix cover screen or external DP/DeX loss after soft reboot (Qualcomm, requires su)</string>
     <string name="tools_band_selection">Band Selection</string>
     <string name="tools_band_selection_summary">Open hidden network band selection</string>
     <string name="tools_service_mode">Service Mode</string>

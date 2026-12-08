@@ -423,6 +423,8 @@
     <string name="tools_terminal_summary">交互式 Shell(su / 无线调试 / Shizuku)</string>
     <string name="tools_shell_identity">Shell 身份</string>
     <string name="tools_shell_identity_summary">确认 uid、SELinux 上下文与内核信息</string>
+    <string name="tools_restart_display_composer">重启显示合成器</string>
+    <string name="tools_restart_display_composer_summary">修复软重启后副屏或外接显示器/DeX 无反应（高通机型，需 root）</string>
     <string name="tools_band_selection">频段选择</string>
     <string name="tools_band_selection_summary">打开隐藏的网络频段选择</string>
     <string name="tools_service_mode">服务模式</string>

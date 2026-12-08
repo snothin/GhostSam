@@ -37,6 +37,14 @@ val SystemTools: List<SystemTool> = listOf(
         command = "id && uname -a",
     ),
     SystemTool(
+        R.string.tools_restart_display_composer,
+        R.string.tools_restart_display_composer_summary,
+        SystemToolKind.COMMAND,
+        command = "setprop ctl.restart vendor.qti.hardware.display.composer || " +
+            "echo 'Error: root (su) required to restart display composer'",
+        checkCommand = "getprop init.svc.vendor.qti.hardware.display.composer",
+    ),
+    SystemTool(
         R.string.tools_band_selection,
         R.string.tools_band_selection_summary,
         SystemToolKind.COMMAND,
